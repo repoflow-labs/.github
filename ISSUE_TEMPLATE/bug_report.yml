@@ -1,0 +1,60 @@
+name: Bug Report
+description: File a bug report to help us improve
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to fill out this bug report!
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: Which repo does this bug affect?
+      placeholder: repoflow-app / repoflow-contract / repoflow-sdk / repoflow-indexer / repoflow-docs
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and expected behavior
+      placeholder: When I did X, Y happened instead of Z
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: How can we reproduce this?
+      placeholder: |
+        1. Clone repo
+        2. Run `npm run dev`
+        3. Click on X
+        4. See error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What version/revision are you running?
+      placeholder: main (commit abc123)
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Environment
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Copy and paste any relevant logs
+      render: shell
